@@ -1,0 +1,42 @@
+/*
+Theme Name: Thảo Dược An Nhiên
+Theme URI: https://thaoduocannhien.net
+Author: Thảo Dược An Nhiên
+Author URI: https://thaoduocannhien.net
+Description: Giao diện thương mại điện tử ngành Sức khỏe & Làm đẹp cho thương hiệu Thảo Dược An Nhiên - Chăm Sóc Cơ Thể, Nuôi Dưỡng Tâm Hồn. Hỗ trợ quản lý Sản phẩm, Danh mục, Tin tức, Giỏ hàng & Thanh toán COD/VietQR trực tiếp trên WordPress.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: thao-duoc-an-nhien
+Tags: e-commerce, health, beauty, herbal, custom-post-type
+*/
+
+:root {
+  --tdan-primary: #1B5E20;
+  --tdan-secondary: #2E7D32;
+  --tdan-bg: #F8FAF7;
+  --tdan-accent: #E65100;
+}
+
+body {
+  background-color: var(--tdan-bg);
+  color: #1A2E1A;
+  font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
